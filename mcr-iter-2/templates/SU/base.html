@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.1/css/bootstrap.min.css"
+        integrity="sha384-VCmXjywReHh4PwowAiWNagnWcLhlEJLA5buUprzK8rxFgeH0kww/aWY76TfkUoSX" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.1/js/bootstrap.min.js"
+        integrity="sha384-XEerZL0cuoUbHE4nZReLT7nx9gQrQreJekYhJD9WNWhH8nEW+0c5qq7aIo2Wl30J"
+        crossorigin="anonymous"></script>
+    <link rel="shortcut icon" type="image/x-icon"
+        href="data:image/png;base64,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" />
+    <style>
+        body {
+            background-color: lightslategrey;
+        }
+    </style>
+    {% block head %}
+    {% endblock %}
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Menu</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <b>
+                    <a class="nav-link" href="/">Home</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/New Account">New Account</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/Login">Login</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/Ask">Ask</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/Instructions">Instructions</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/About">About</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/Contact">Contact</a>
+                </b>
+                <b>
+                    <a class="nav-link" href="/IS/Search Institue(s)">Search Institutes</a>
+                </b>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <br>
+    <center>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category }}" role="alert">
+            <h4>{{ message }}</h4>
+        </div>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+        <br>
+        <br>
+    </center>
+    <center>
+        <div class="container">
+            {% block body %}
+            {% endblock %}
+        </div>
+    </center>
+    <br>
+    <br>
+</body>
+
+</html>
