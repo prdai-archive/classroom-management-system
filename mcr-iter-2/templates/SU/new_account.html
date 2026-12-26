@@ -1,0 +1,66 @@
+{% extends "SU/base.html" %}
+{% block head %}
+<title>New Account IS</title>
+{% endblock %}
+{% block body %}
+<div class="jumbotron">
+    <form method="POST" action="" enctype="multipart/form-data">
+        <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" class="form-control" autocomplete="off" value="{{ email }}" name="E" id="email"
+                aria-describedby="emailHelp" placeholder="Enter email">
+            <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+        </div>
+        <div class="form-group">
+            <label for="user_name">User Name</label>
+            <input type="text" class="form-control" autocomplete="off" value="{{ user_name }}" name="UN" id="user_name"
+                placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" class="form-control" value="{{ name }}" name="N" id="name" placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" class="form-control" autocomplete="off" value="{{ password }}" name="P" id="password"
+                placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="about_info">About Info</label>
+            <input type="text" class="form-control" name="AI" autocomplete="off" value="{{ about_info }}"
+                id="about_info" placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="contact_info">Contact Info</label>
+            <input type="text" class="form-control" value="{{ contact_info }}" autocomplete="off" name="CI"
+                id="contact_info" placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="contact_number">Contact Number</label>
+            <input type="tel" class="form-control" value="{{ contact_number }}" autocomplete="off" id="contact_number"
+                name="CN" placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="motto">Motto</label>
+            <input type="text" name="M" value="{{ motto }}" class="form-control" autocomplete="off" id="motto"
+                placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="in_name">Institute Name</label>
+            <input type="text" class="form-control" value="{{ institute_name }}" autocomplete="off" name="IN"
+                id="in_name" placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="in_name">Logo url</label>
+            <input type="text" class="form-control" value="{{ logo }}" name="L" autocomplete="off" id="in_name"
+                placeholder="Password">
+        </div>
+        <div class="form-group">
+            <label for="in_name">Bg Image url</label>
+            <input type="text" class="form-control" value="{{ bg_image }}" autocomplete="off" name="BGI" id="in_name"
+                placeholder="Password">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
+{% endblock %}

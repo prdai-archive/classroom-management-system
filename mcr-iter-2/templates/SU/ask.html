@@ -1,0 +1,36 @@
+{% extends "SU/base.html" %}
+{% block head %}
+<title>Ask</title>
+{% endblock %}
+{% block body %}
+<div class="jumbotron">
+    <form method="POST" action="">
+        <div class="form-group">
+            <label for="user_name">Topic</label>
+            <input type="text" class="form-control" name="T" id="user_name" placeholder="Topic">
+        </div>
+        <div class="form-group">
+            <label for="password">Problem</label>
+            <input type="text" class="form-control" name="P" id="password" placeholder="Problem">
+        </div>
+        <div class="form-group">
+            <label for="password">Email</label>
+            <input type="text" class="form-control" name="E" id="password" placeholder="Email">
+        </div>
+        <div class="form-group">
+            <label for="password">Institute Name</label>
+            <input type="text" class="form-control" name="IN_NAME" id="password" placeholder="Email">
+        </div>
+        <small id="emailHelp" class="form-text text-muted">Optional (But it will fix the Problem soon)</small>
+</div>
+<div class="form-group">
+    <label for="password">Name</label>
+    <input type="text" class="form-control" name="N" id="password" placeholder="Name">
+</div>
+<button type="submit" class="btn btn-primary">Submit</button>
+<br>
+</form>
+<br>
+<a href="tel:0718024596"><button class="btn btn-primary">Call if a Emergency</button></a>
+</div>
+{% endblock %}

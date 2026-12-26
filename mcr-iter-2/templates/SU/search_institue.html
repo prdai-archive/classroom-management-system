@@ -1,0 +1,30 @@
+{% extends "SU/base.html" %}
+{% block head %}
+<title>About IS</title>
+{% endblock %}
+{% block body %}
+<div class="jumbotron">
+  <h1>
+    <form class="form-inline" method="POST">
+      <center>
+        <input class="form-control mr-sm-2" type="search" autocomplete="off" name="S" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+      </center>
+    </form>
+  </h1>
+</div>
+<div class="jumbotron">
+  {% for institute in institutes %}
+  <h4>
+    <div class="card" style="width: 18rem;">
+      <div class="card-body">
+        <h5 class="card-title">{{ institute }}</h5>
+        <a href="/IS/Search Institues/Institue_search={{ institute }}" class="btn btn-primary">Institute Home</a>
+      </div>
+    </div>
+  </h4>
+  {% endfor %}
+</div>
+</div>
+
+{% endblock %}
